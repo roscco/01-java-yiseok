@@ -1,0 +1,11 @@
+#깃에 올라갈 필요 없는 파일들 설정
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compiled class / build output
+out/
+*.class
+
+# macOS
+.DS_Store
