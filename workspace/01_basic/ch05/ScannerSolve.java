@@ -24,6 +24,7 @@ public class ScannerSolve {
         System.out.print("영어 점수(정수) 입력 : ");
         int eng = scanner.nextInt();
 
+        // 재사용이 가능하게 평균, 총점 같은 변수를 따로 만들어 관리하자.
         System.out.printf("입력 결과 - 이름 : %s, 총점 : %d, 평균 : %.1f", name, kor + eng, (kor + eng) / 2.0 );
 
         scanner.close();
