@@ -24,8 +24,8 @@ public class ScoreTest {
         int namuSum = namuKor + namuEng + namuMath; // 나무의 총점
         double namuAvg = namuSum / 3.0; // 나무의 평균
         namuAvg = Math.round(namuAvg);
-        System.out.println("하루의 총점 : " + namuSum);
-        System.out.println("하루의 평균 : " + namuAvg);
+        System.out.println("나무의 총점 : " + namuSum);
+        System.out.println("나무의 평균 : " + namuAvg);
 
         // 반 총점과 평균 출력
         int totalSum = haruSum + namuSum;   // 전체 총점
